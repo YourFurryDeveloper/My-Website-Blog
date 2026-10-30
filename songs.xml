@@ -1,5 +1,12 @@
 <songs>
     <song>
+        <title>Aquamarine Foam</title>
+        <duration>3:03</duration>
+        <img>img/yt/aquamarinefoam.webp</img>
+        <link>https://www.youtube.com/watch?v=WBoR1Xl4SzQ</link>
+    </song>
+
+    <song>
         <title>Ethereal</title>
         <duration>2:24</duration>
         <img>img/yt/ethereal.webp</img>
